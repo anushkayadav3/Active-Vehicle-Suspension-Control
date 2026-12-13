@@ -29,8 +29,13 @@ This project models a two-degree-of-freedom quarter-car suspension and compares 
 | PID | 13.727 | 1.5341 | 67.345 | 51.630 |
 | Pole Placement | 14.785 | 1.5354 | 72.884 | 51.384 |
 | LQR | 13.334 | 1.4819 | 79.279 | 50.609 |
+### Simulation graphs
 
-[Bump comparison plot](Results/Comparison_Graph_1.png)
+![Body Acceleration](Comparison_Graph_1.png)
+
+![Suspension Deflection](Comparison_Graph_2.png)
+
+![Tire Deflection](Comparison_Graph_3.png)
 
 ### Random road
 
@@ -41,11 +46,15 @@ This project models a two-degree-of-freedom quarter-car suspension and compares 
 | Pole Placement | 0.41673 | 2.4315 | 1.0995 | 56.701 |
 | LQR | 0.38648 | 2.7902 | 1.1597 | 0.30306 |
 
-![Random road acceleration](Results/Random_Body_Acceleration.png)
-![Suspension deflection](Results/Random_Suspension_Deflection.png)
-![Tire deflection](Results/Random_Tire_Deflection.png)
-![Actuator force](Results/Actuator_Force_Comparison.png)
+### Simulation graphs
 
+![Body Acceleration](Random_Body_Acceleration.png)
+
+![Suspension Deflection](Random_Suspension_Deflection.png)
+
+![Tire Deflection](Random_Tire_Deflection.png)
+
+![Actuator Force](Actuator_Force_Comparison.png)
 ## Key findings
 
 - PID reduced peak bump suspension deflection by approximately 15.1% and random-road RMS suspension deflection by 14.4% relative to passive suspension.
@@ -66,9 +75,12 @@ Requirements: MATLAB R2025b, Simulink and Control System Toolbox.
 
 ## Repository contents
 
-- Root: five MATLAB scripts, eight Simulink models and saved MAT simulation data.
-- `Results/`: comparison plots and Excel performance tables.
-- `Documentation/`: technical project report.
+- MATLAB scripts (.m)
+- Eight Simulink models (.slx)
+- Saved simulation data (.mat)
+- Comparison graphs (.png)
+- Performance comparison tables (.xlsx)
+- Technical project report (.pdf)
 
 ## Limitations and future work
 
@@ -76,4 +88,4 @@ The tested peak/RMS bump metrics, random-road RMS metrics and actuator force met
 
 ## Technical report
 
-See [project report](Documentation/Active_Suspension_Project_Report.pdf) for the mathematical model, controller methodology and detailed discussion.
+See [project report](Active_Suspension_GitHub_Report.pdf) for the mathematical model, controller methodology and detailed discussion.
